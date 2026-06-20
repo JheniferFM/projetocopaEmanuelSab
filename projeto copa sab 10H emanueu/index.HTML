@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Copa do Mundo 2026 — 48 Seleções</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="Style.CSS">
+</head>
+<body>
+
+<div id="app">
+  <div class="header">
+    <div style="font-size:40px;margin-bottom:8px">🏆</div>
+    <h1>Copa do Mundo 2026</h1>
+    <p>48 seleções classificadas · EUA, Canadá & México</p>
+  </div>
+  <div class="search-wrap">
+    <i class="ti ti-search"></i>
+    <input type="text" id="search" placeholder="Buscar seleção..." autocomplete="off" />
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">Nenhuma seleção encontrada.</div>
+</div>
+
+<div class="modal-bg" id="modal-bg" style="display:none">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modal-close">✕</button>
+    <div class="modal-flag" id="m-flag"></div>
+    <div class="modal-name" id="m-name"></div>
+    <div class="modal-conf" id="m-conf"></div>
+    <hr class="divider">
+    <div class="info-row">
+      <span class="info-label">🏛️ Capital</span>
+      <span class="info-value" id="m-capital"></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">🌍 Confederação</span>
+      <span class="info-value" id="m-confed"></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">🏆 Títulos</span>
+      <span id="m-trophies"></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">👕 Ranking FIFA</span>
+      <span class="info-value" id="m-rank"></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">📍 Continente</span>
+      <span class="info-value" id="m-cont"></span>
+    </div>
+  </div>
+</div>
+
+<script src="Script.Js"></script>
+
+</body>
+</html>
